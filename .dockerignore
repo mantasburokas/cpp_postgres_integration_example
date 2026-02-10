@@ -1,0 +1,57 @@
+# Version control
+.git
+.gitignore
+
+# Build artifacts (rebuild in container)
+build/
+out/
+cmake-build-*/
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.pdb
+*.ilk
+
+# CMake generated (regenerate in container)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE / editor
+.vs/
+.idea/
+.vscode/
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+*.sln
+*.suo
+
+# Environment and secrets (do not bake into image)
+.env
+.env.*
+!.env.example
+
+# Documentation (optional: remove if needed in image)
+*.md
+!README.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Package manager caches
+vcpkg_installed/
+conan/
+.conan/
+
+# Misc
+*.swp
+*.swo
+*~
